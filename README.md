@@ -1,4 +1,3 @@
-# Mesa Haus, Brisbane demo website
+# BRUN Coffee Demo Website
 
-Demo one page website built by Habtech for Mesa Haus, Brisbane.
-Static site, open index.html. Demo preview only, not the live website.
+One page demo preview built for BRUN Coffee (Ikeja GRA, Lagos) by Habtech. Not the live website.
